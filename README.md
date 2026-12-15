@@ -1,17 +1,36 @@
 # Course scheduling
-Team: [fill in all names]
 
-Course.h defines records; Algorithms.h declares functions; Algorithms.cpp implements sorting, scheduling and exhaustive checks; main.cpp handles I/O; tests.cpp contains doctest cases; testdata contains examples.
+Team: Rauofhe Abu Nasra, Amen Abd Alkhader
 
-Download the official doctest header into this directory: https://raw.githubusercontent.com/doctest/doctest/master/doctest/doctest.h
-Record its version after downloading.
+## Project files
 
-Build and run:
-```
-g++ -Wall -Wextra main.cpp Algorithms.cpp -o courses
-./courses < testdata/sample.in
- g++ -Wall -Wextra tests.cpp Algorithms.cpp -o tests
-./tests
-```
-The main program was compiled and the three supplied examples matched. The doctest suite still needs to be run after obtaining the header.
-g++ (Debian 14.2.0-19) 14.2.0
+Course.h defines the course structure.
+Algorithms.h declares the functions.
+Algorithms.cpp implements the algorithms.
+main.cpp handles input and output.
+tests.cpp contains automated tests.
+testdata contains input and output examples.
+
+## Build and run (Windows)
+
+g++ -Wall -Wextra main.cpp Algorithms.cpp -o courses.exe
+courses.exe < testdata/sample.in
+
+## Automated tests
+
+g++ -Wall -Wextra tests.cpp Algorithms.cpp -o tests.exe
+tests.exe
+
+## Test results
+
+Compiler: GCC 16.2.0
+Doctest version: 2.5.0
+Test cases: 4 passed, 0 failed
+Assertions: 5429 passed, 0 failed
+Status: SUCCESS
+
+The main program was also tested with the three supplied examples using GCC 14.2.0.
+
+## Dependency
+
+The official doctest.h header is included in the repository.
